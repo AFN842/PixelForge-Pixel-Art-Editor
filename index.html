@@ -38,8 +38,70 @@
                 <span>=</span>
                 Eraser
             </button>
+
+            <div class="divider"></div>
+
+            <span class="section-label">COLOR</span>
+
+            <input type="color" id="colorPicker" value="#ffffff">
+
+            <div class="divider"></div>
+
+            <span class="section-label">BRUSH SUZE</span>
+
+            <input
+                type="range"
+                id="brushSize"
+                min="1"
+                max="8"
+                value="1"
+            >
+
+            <span id="sizeValue" class="size-value">1 px</span>
+
+            <div class="divider"></div>
+
+            <button id="undoBtn" class="tool">
+                Undo
+            </button>
+
+            <button id="clearBtn" class="tool danger">
+                Clear
+            </button>
         </aside>
+
+        <section class="editor-area">
+
+            <div class="editor-hading">
+                <div>
+                    <h2>Untitled Project</h2>
+                    <p>64 x 64 pixels</p>
+                </div>
+
+                <span class="status" id="status">Ready</span>
+            </div>
+
+            <div class="canvas-container">
+                <canvas
+                    id="pixelCanvas"
+                    width="64"
+                    height="64"
+                ></canvas>
+            </div>
+
+            <div class="canvas-footer">
+                <span>LEFT CLICK / TOUCH TO DRAW</span>
+                <span>64 x 64</span>
+            </div>
+        </section>
     </main>
+    <footer>
+        PixelForge<span>.</span> Version 0.1.0
+    </footer>
+
+    <script src="js/canvas.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/main.js"></script>
 
 </body>
 </html>
