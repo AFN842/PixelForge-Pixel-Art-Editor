@@ -85,3 +85,92 @@ button {
 button:hover {
     opacity: 0.85;
 }
+
+.workspace {
+    display: flex;
+    min-height: calc(100vh - 120px);
+}
+
+.toolbar {
+    width: 190px;
+    background: #17181d;
+    border-right: 1px solid #292a30;
+    padding: 24px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.section-label {
+    color: #777984;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 5px 0;
+}
+
+.divider {
+    height: 1px;
+    background: #292a30;
+    margin: 10px 0;
+}
+
+.tool {
+    background: transparent;
+    border: 1px solid transparent;
+    color: #a6a6b0;
+    padding: 11px;
+    text-align: left;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.tool span {
+    display: inline-block;
+    width: 23px;
+    font-size: 16px;
+}
+
+.tool:hover,
+.tool.active {
+    background: #292632;
+    color: white;
+    border-color: #40365f;
+}
+
+.tool.danger:hover {
+    background: #392326;
+    border-color: #63343a;
+}
+
+#colorPicker {
+    width: 100%;
+    height: 38px;
+    border: 1px solid #34353d;
+    border-radius: 7px;
+    background: #22232a;
+    padding: 4px;
+    cursor: pointer;
+}
+
+#brushSize {
+    width: 100%;
+    accent-color: #7959e8;
+}
+
+.size-value {
+    color: #a6a6b0;
+    font-size: 11px;
+}
+
+footer {
+    background: #17181d;
+    border-top: 1px solid #292a30;
+    color: #777984;
+    padding: 13px;
+    font-size: 11px;
+}
+
+footer span {
+    color: #7959e8;
+}
